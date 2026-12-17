@@ -1,10 +1,10 @@
 {
   "app": "TraCuuHoaDon",
-  "version": "2.0.1",
-  "notes": "mới nhất",
-  "exe_sha256": "9a5d00a2ec2afc21bd5528bcc025d37f1742bc8b955b990b4c95483f10d34f50",
-  "package_sha256": "00d56ae5200c538cb07d1db21bc05742a0d6ecea7e51ae18169290c576da3ba9",
-  "package_size": 60635763,
-  "package_url": "https://github.com/trunginfo-lang/tra-cuu-hoa-don-updates/releases/download/v2.0.1/TraCuuHoaDon_UPDATE_V2_0_1.zip",
-  "signature": "9BdVdGbAHUztbslWIZ3wVQrG0tWyvazfXizzE+WadvGfyZZIGeroU3Fd9gPCLMaZxfNC9ScvplanS/+UlaDWDQ=="
+  "version": "2.0.2",
+  "notes": "moi",
+  "exe_sha256": "f3da1a3b6f525b546c1110a2fac2d2ed46c8751b8f60ba5dbeec3edd9fe4d43b",
+  "package_sha256": "0a59b605257ae8ba6017541a4097444a8dd19c06953df266220b7510361cf62b",
+  "package_size": 60633244,
+  "package_url": "https://github.com/trunginfo-lang/tra-cuu-hoa-don-updates/releases/download/v2.0.2/TraCuuHoaDon_UPDATE_V2_0_2.zip",
+  "signature": "s9AJlR2vj+aknKhfWQML+oCHIJgrqFy6LbT6ZsG5VmMZkF5rNzvefsMqfeDa6zf67b0om7nvyY5b0d3kJ1KMAg=="
 }
